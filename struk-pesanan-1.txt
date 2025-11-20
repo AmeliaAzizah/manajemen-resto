@@ -1,0 +1,8 @@
+=== STRUK PESANAN ===
+- Nasi Goreng : Rp30000.0
+- Es Teh : Rp10000.0
+- DISKON: Minuman (5.0%)
+---------------------------
+Total sebelum diskon : Rp40000.0
+Total diskon         : Rp2000.0
+Total bayar          : Rp38000.0

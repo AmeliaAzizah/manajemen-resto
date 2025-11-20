@@ -1,0 +1,3 @@
+MAKANAN|Nasi Goreng|30000.0|Main Course|Nasi
+MINUMAN|Es Teh|10000.0|Tea|Dingin
+DISKON|Minuman|5.0
